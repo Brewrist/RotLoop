@@ -1,0 +1,4 @@
+mode,last_correct,exact_correct,last_accuracy,exact_accuracy,all_position_accuracy,first8_exact,final_correct_but_prefix_wrong,flagged,correct_on_flagged,gains_vs_right,losses_vs_right
+right,502,370,0.98046875,0.72265625,0.9919281005859375,0.98046875,132,142,0,0,0
+conditional,509,509,0.994140625,0.994140625,0.9968719482421875,1.0,0,142,139,139,0
+left,503,503,0.982421875,0.982421875,0.9902801513671875,1.0,0,142,135,135,2

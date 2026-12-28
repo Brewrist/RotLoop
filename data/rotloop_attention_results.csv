@@ -1,0 +1,11 @@
+run_id,model,train_seed,backend,input_seed,length,loops,mode,samples,last_correct,exact_correct,last_accuracy,exact_accuracy,all_position_accuracy,both_last_correct,only_variant_last_correct,only_baseline_last_correct
+3e745c931a,static_rot,3,numpy,950031,32,32,original,256,7,0,0.02734375,0.0,0.569580078125,7,0,0
+3e745c931a,static_rot,3,numpy,950031,32,32,freeze,256,6,0,0.0234375,0.0,0.755615234375,4,2,3
+3e745c931a,static_rot,3,numpy,950031,32,32,window_freeze,256,156,149,0.609375,0.58203125,0.9232177734375,3,153,4
+3e745c931a,static_rot,3,numpy,950031,32,32,distance_freeze,256,6,0,0.0234375,0.0,0.7862548828125,4,2,3
+3e745c931a,static_rot,3,numpy,950031,32,32,window_distance,256,232,97,0.90625,0.37890625,0.8245849609375,5,227,2
+3e745c931a,static_rot,3,numpy,950031,32,32,combined,256,243,236,0.94921875,0.921875,0.98193359375,5,238,2
+3e745c931a,static_rot,3,numpy,950032,64,64,original,128,2,0,0.015625,0.0,0.1326904296875,2,0,0
+3e745c931a,static_rot,3,numpy,950032,64,64,combined,128,109,100,0.8515625,0.78125,0.94580078125,2,107,0
+3e745c931a,static_rot,3,numpy,950033,128,128,original,32,0,0,0.0,0.0,0.0634765625,0,0,0
+3e745c931a,static_rot,3,numpy,950033,128,128,combined,32,16,12,0.5,0.375,0.79736328125,0,16,0
